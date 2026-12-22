@@ -82,7 +82,7 @@ python-backend/
   tests/                  Offline tests (no API key needed)
   evals/                  24 scripted customer scenarios + runner + report
 ui/                       Next.js + ChatKit web chat with live agent view
-docs/                     Runbook and case study
+docs/                     Design walkthrough, runbook and case study
 ```
 
 ## 5. Run it locally
@@ -124,7 +124,7 @@ The eval suite covers order tracking (including Hinglish and Telugu), size and e
 
 **Render:** this repo includes `render.yaml`. In Render, choose *New > Blueprint*, pick this repository, and fill in the secret environment variables.
 
-**WhatsApp:** in the Meta developer dashboard, set the webhook URL to `https://<your-backend>/whatsapp/webhook`, use your `WHATSAPP_VERIFY_TOKEN`, and subscribe to `messages`. Steps are in [docs/RUNBOOK.md](docs/RUNBOOK.md).
+**WhatsApp:** in the Meta developer dashboard, set the webhook URL to `https://<your-backend>/whatsapp/webhook`, use your `WHATSAPP_VERIFY_TOKEN`, and subscribe to `messages`. Steps are in [docs/RUNBOOK.md](docs/RUNBOOK.md). How each part works and why is in [docs/DESIGN.md](docs/DESIGN.md).
 
 **Owner dashboard:**
 
