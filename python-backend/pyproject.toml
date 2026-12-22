@@ -1,5 +1,5 @@
 [project]
-name = "signe-support-agents"
+name = "signe-ai-support-desk"
 version = "1.0.0"
 requires-python = ">=3.11"
 description = "Multi-agent customer support for Signe, a campus clothing brand (OpenAI Agents SDK)"

@@ -1,6 +1,6 @@
-# Signe Support Agents
+# Signe AI Support Desk
 
-[![CI](https://github.com/dharavathshivaji5522/signe-support-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/dharavathshivaji5522/signe-support-agents/actions/workflows/ci.yml)
+[![CI](https://github.com/dharavathshivaji5522/signe-ai-support-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/dharavathshivaji5522/signe-ai-support-desk/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI-Agents_SDK-black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688)

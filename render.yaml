@@ -1,7 +1,7 @@
 # One-click deploy of the backend on Render: https://render.com/docs/blueprint-spec
 services:
   - type: web
-    name: signe-support-agents
+    name: signe-ai-support-desk
     runtime: docker
     dockerfilePath: ./Dockerfile
     healthCheckPath: /health
