@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: .
+    env_file: python-backend/.env
+    ports:
+      - "8000:8000"
+    volumes:
+      - signe-data:/data
+
+volumes:
+  signe-data:

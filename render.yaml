@@ -1,0 +1,22 @@
+# One-click deploy of the backend on Render: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: signe-support-agents
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: SIGNE_ADMIN_TOKEN
+        generateValue: true
+      - key: SIGNE_ALLOWED_ORIGINS
+        value: http://localhost:3000
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: WHATSAPP_VERIFY_TOKEN
+        generateValue: true
+      - key: SIGNE_OWNER_WHATSAPP
+        sync: false

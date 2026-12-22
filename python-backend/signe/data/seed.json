@@ -1,0 +1,137 @@
+{
+  "_note": "DEMO DATA ONLY. Product names, prices, stock, customers and orders below are illustrative samples used for local runs, tests and evals. Replace with Signe's real catalogue and order export before going live (see docs/RUNBOOK.md).",
+  "size_chart_chest_inches": {
+    "S": [36, 38],
+    "M": [38, 40],
+    "L": [40, 42],
+    "XL": [42, 44],
+    "XXL": [44, 46]
+  },
+  "products": [
+    {
+      "product_id": "HOOD-DEPT",
+      "name": "Custom Department Hoodie",
+      "price_inr": 899,
+      "personalised": true,
+      "stock": {"S": 12, "M": 20, "L": 4, "XL": 0, "XXL": 6},
+      "bulk_tiers": [[20, 849], [50, 799], [100, 749]],
+      "lead_time_days": 10
+    },
+    {
+      "product_id": "TEE-FEST",
+      "name": "Fest T-Shirt",
+      "price_inr": 499,
+      "personalised": false,
+      "stock": {"S": 30, "M": 45, "L": 38, "XL": 15, "XXL": 9},
+      "bulk_tiers": [[20, 449], [50, 419], [100, 389]],
+      "lead_time_days": 7
+    },
+    {
+      "product_id": "TEE-OVR",
+      "name": "Oversized Tee",
+      "price_inr": 599,
+      "personalised": false,
+      "stock": {"S": 8, "M": 0, "L": 14, "XL": 11, "XXL": 3},
+      "bulk_tiers": [[20, 549], [50, 519], [100, 489]],
+      "lead_time_days": 7
+    },
+    {
+      "product_id": "JKT-VAR",
+      "name": "Varsity Jacket",
+      "price_inr": 1499,
+      "personalised": true,
+      "stock": {"S": 3, "M": 7, "L": 5, "XL": 2, "XXL": 0},
+      "bulk_tiers": [[20, 1399], [50, 1349], [100, 1299]],
+      "lead_time_days": 14
+    },
+    {
+      "product_id": "JRS-HALL",
+      "name": "Hall Sports Jersey",
+      "price_inr": 699,
+      "personalised": true,
+      "stock": {"S": 10, "M": 16, "L": 12, "XL": 7, "XXL": 4},
+      "bulk_tiers": [[20, 649], [50, 619], [100, 589]],
+      "lead_time_days": 9
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "SGN-1001",
+      "customer_name": "Demo Customer A",
+      "phone": "+919000000001",
+      "product_id": "TEE-FEST",
+      "size": "M",
+      "quantity": 1,
+      "amount_inr": 499,
+      "status": "shipped",
+      "courier": "Delhivery",
+      "awb": "DL0000001001",
+      "eta_days": 2
+    },
+    {
+      "order_id": "SGN-1002",
+      "customer_name": "Demo Customer B",
+      "phone": "+919000000002",
+      "product_id": "TEE-OVR",
+      "size": "L",
+      "quantity": 1,
+      "amount_inr": 599,
+      "status": "delivered",
+      "delivered_days_ago": 3
+    },
+    {
+      "order_id": "SGN-1003",
+      "customer_name": "Demo Customer C",
+      "phone": "+919000000003",
+      "product_id": "HOOD-DEPT",
+      "size": "L",
+      "quantity": 1,
+      "amount_inr": 899,
+      "status": "in_production",
+      "eta_days": 6
+    },
+    {
+      "order_id": "SGN-1004",
+      "customer_name": "Demo Customer D",
+      "phone": "+919000000004",
+      "product_id": "TEE-FEST",
+      "size": "S",
+      "quantity": 1,
+      "amount_inr": 499,
+      "status": "delivered",
+      "delivered_days_ago": 2
+    },
+    {
+      "order_id": "SGN-1005",
+      "customer_name": "Demo Customer E",
+      "phone": "+919000000005",
+      "product_id": "JKT-VAR",
+      "size": "M",
+      "quantity": 1,
+      "amount_inr": 1499,
+      "status": "delivered",
+      "delivered_days_ago": 4
+    },
+    {
+      "order_id": "SGN-1006",
+      "customer_name": "Demo Customer F",
+      "phone": "+919000000006",
+      "product_id": "TEE-FEST",
+      "size": "XL",
+      "quantity": 1,
+      "amount_inr": 499,
+      "status": "delivered",
+      "delivered_days_ago": 15
+    },
+    {
+      "order_id": "SGN-1007",
+      "customer_name": "Demo Customer G",
+      "phone": "+919000000007",
+      "product_id": "TEE-OVR",
+      "size": "S",
+      "quantity": 1,
+      "amount_inr": 599,
+      "status": "placed"
+    }
+  ]
+}
