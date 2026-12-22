@@ -111,7 +111,7 @@ uv run --env-file .env uvicorn main:app --reload --port 8000
 
 ```bash
 cd python-backend
-uv run pytest -q            # 19 offline tests: business rules, verification gate, API, webhook
+uv run pytest -q            # 20 offline tests: business rules, verification gate, API, webhook
 uv run --env-file .env python evals/run_evals.py          # 24 live scenarios
 uv run --env-file .env python evals/run_evals.py --only security
 ```

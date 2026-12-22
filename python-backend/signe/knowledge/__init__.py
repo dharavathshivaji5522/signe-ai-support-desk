@@ -23,6 +23,7 @@ SYNONYMS = {
     "return": "returns", "refund": "refunds", "money": "refunds", "cancel": "cancelled",
     "exchange": "exchanges", "swap": "exchanges", "size": "size", "fit": "size",
     "deliver": "delivery", "shipping": "delivery", "ship": "delivery", "days": "delivery",
+    "long": "delivery", "arriv": "delivery", "dispatch": "delivery", "track": "delivery",
     "bulk": "bulk", "club": "bulk", "team": "bulk", "pay": "payment", "upi": "payment",
     "wash": "care", "fabric": "fabric", "cotton": "fabric", "gsm": "fabric",
     "damaged": "defective", "broken": "defective", "torn": "defective", "wrong": "defective",
@@ -56,6 +57,8 @@ def search(question: str, k: int = 2) -> list[tuple[str, str]]:
     scored = []
     for title, body in _sections(str(config.POLICY_PATH)):
         score = 2 * len(q & _tokens(title)) + len(q & _tokens(body))
+        if title.lower().startswith("about"):
+            score -= 1  # brand overview only wins when nothing specific matches
         if score:
             scored.append((score, title, body))
     scored.sort(key=lambda x: -x[0])

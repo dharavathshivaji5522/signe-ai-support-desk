@@ -94,3 +94,8 @@ def test_order_tools_refuse_until_verified():
     state.verified, state.order_id = True, "SGN-1001"
     assert _require_verified(ctx, "sgn1001") is None
     assert _require_verified(ctx, "SGN-1002")  # verified for a different order
+
+
+def test_policy_search_handles_delivery_time_questions():
+    for q in ["how long does a personalised hoodie take", "when will my order arrive"]:
+        assert knowledge.search(q)[0][0] == "Shipping and delivery times"
